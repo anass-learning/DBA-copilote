@@ -1,0 +1,47 @@
+# Python & environnements virtuels
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Secrets & configuration locale
+.env
+
+# Bases SQLite locales & artefacts temporaires
+*.db
+*.sqlite
+*.sqlite3
+
+# Caches d'outils
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Tests, benchmarks, démos et rapports générés
+test_*.py
+run_all_tests.py
+benchmark.py
+eval_llm_benchmark.py
+demo_live_db.py
+reports/
+data/
+*.log
+
+# Documents internes / académiques / soutenance
+*.pdf
+Dossier de lancement (semaine 1).md
+FICHE_MEMO_SOUTENANCE.md
+SUPPORT_SOUTENANCE.md
+docs/
+
